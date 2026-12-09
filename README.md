@@ -719,6 +719,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 Other directories of prediction market tools. Some offer paid or featured listings, or use affiliate links.
 
+- [PolyAudit](https://polyaudit.site): Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 - [PredictionMarket.tools](https://www.predictionmarket.tools/): Polymarket and Kalshi tool directory with comparisons, calculators and bot guides.
 - [LaunchPoly](https://launchpoly.com): Polymarket and Kalshi tools ranked weekly by trader votes, with comparisons and calculators.
 - [Prediction Market Use Cases](https://prediction-market-use-cases.vercel.app/): open-source Kalshi and Polymarket bots, AI agents and data tools, linked to their source.
