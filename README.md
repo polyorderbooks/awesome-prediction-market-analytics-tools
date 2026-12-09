@@ -35,6 +35,7 @@ If this list saves you some digging, a ⭐ on the repo helps more people find it
 
 ## ⭐ Featured
 
+- **[PolyAudit](https://polyaudit.site)**: Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 - **[Predictbook](https://predictbook.co)**: Independent prediction-market intelligence, built to make Kalshi and Polymarket pricing actually legible.
   Real-time monitoring across politics, crypto, sports, tech, and economics, plus whale-move tracking and cross-platform arbitrage spotting. This is written analysis, not just alerts: every piece cites its sources and links the underlying market, explaining not just what a price is but why it got there and what trade it implies.
   - **Best for:** anyone who wants the numbers explained in writing, not just pinged at.
